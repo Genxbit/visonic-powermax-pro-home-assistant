@@ -4,7 +4,7 @@
 
 A practical, photo-led installation guide for connecting a Visonic PowerMax Pro to a Raspberry Pi 4 using an FTDI USB-to-TTL cable. Retain the existing wireless sensors and monitor their states locally, without a mandatory cloud subscription.
 
-<p align="center"><img src="images/pc-ip-connected.jpg" width="650" alt="FTDI cable connected to the PowerMax Pro PC/IP connector"></p>
+> **Safety and responsibility:** Follow this guide at your own risk. The author accepts no responsibility for damage, injury, false alarms, or interruption of alarm or monitoring service. Before starting work, notify your alarm provider (if applicable) and place the system in service/maintenance mode. Follow the panel manual; use a qualified installer if you are unsure about the wiring or power supply.
 
 **Tested setup:** PowerMax Pro · Raspberry Pi 4 · 9600 baud · 5 V adapter setting · Visonic 0.13.1.7 (pre-release) · PowerLink mode.
 
@@ -21,6 +21,14 @@ A practical, photo-led installation guide for connecting a Visonic PowerMax Pro 
 9. [References](#references)
 
 ## Hardware
+
+The reference installation uses this PowerMax Pro panel and FTDI USB-to-TTL cable.
+
+<p align="center">
+  <img src="images/01-powermax-pro.jpg" width="300" alt="Front view of the Visonic PowerMax Pro panel">
+  &nbsp;&nbsp;
+  <img src="images/cable.jpg" width="340" alt="FTDI USB-to-TTL cable used for the serial connection">
+</p>
 
 | Item | Product used |
 | --- | --- |
@@ -43,9 +51,11 @@ Locate **PC/IP**, between **ZONES** and **DUAL RS-232**.
 
 <img src="images/pc-ip-location.jpg" width="650" alt="PC/IP header between ZONES and DUAL RS-232">
 
-With both devices unpowered, verify the panel pinout and set the adapter selector to **5 V** for the tested setup. Connect the three leads as shown below.
+With both devices unpowered, verify the panel pinout and set the adapter selector to **5 V** for the tested setup. The wider photo below shows the PC/IP connector in context, between the other panel ports.
 
-<img src="images/pc-ip-connected.jpg" width="650" alt="Black, blue and green leads connected to the middle three positions of the PC/IP header">
+<img src="images/05-pc-ip-connected.jpg" width="850" alt="Wider view of the PowerMax Pro ports, with black, blue and green leads connected at PC/IP">
+
+Connect the three leads as shown in the photo.
 
 | Cable lead | Panel signal |
 | --- | --- |
